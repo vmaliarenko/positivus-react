@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:focus-visible {
+  outline: 2px solid #191a23;
+  outline-offset: 3px;
+}
+
+:where(footer, #testimonials, #use-cases) :focus-visible {
+  outline-color: #b9ff66;
+}

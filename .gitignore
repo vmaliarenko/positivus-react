@@ -1,0 +1,28 @@
+# Dependencies and generated files
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.local
+
+# Local work and environment files
+Backup/
+.portfolio-review/
+/original-source.tar.gz
+*[Rr]ollback*.tar
+*[Rr]ollback*.tar.*
+*[Rr]ollback*.tgz
+*[Rr]ollback*.zip
+.env
+.env.*
+!.env.example
+.npmrc.local
+
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
